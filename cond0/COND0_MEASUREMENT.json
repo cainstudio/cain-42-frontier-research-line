@@ -1,0 +1,59 @@
+{
+ "decision": "BELOW_SESOI",
+ "engine_sha256": "c592ea396232883961d335d8c23b3ca9fcc011d5d422a7534529a56dea424545",
+ "generated_at": "2026-12-01T15:51:00Z",
+ "max_gain": 0.032492,
+ "model_calls": 0,
+ "n_sealed": 1031,
+ "per_salt": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "b02_screen4": 1.160524,
+   "b02_screen4+cv_auto": 1.112512,
+   "b02_screen4+pair_auto": 1.105723,
+   "b03_screen6": 1.180892,
+   "b03_screen6+cv_auto": 1.121726,
+   "b03_screen6+pair_auto": 1.117362,
+   "b05_wide16": 1.192047,
+   "b05_wide16+cv_auto": 1.224539,
+   "b05_wide16+pair_auto": 1.21872
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "b02_screen4": 1.152279,
+   "b02_screen4+cv_auto": 1.13967,
+   "b02_screen4+pair_auto": 1.126091,
+   "b03_screen6": 1.145975,
+   "b03_screen6+cv_auto": 1.1387,
+   "b03_screen6+pair_auto": 1.124151,
+   "b05_wide16": 1.241513,
+   "b05_wide16+cv_auto": 1.225024,
+   "b05_wide16+pair_auto": 1.243453
+  }
+ },
+ "policies": {
+  "51d2bc6278c08955bf36a720d7d998e2": {
+   "best_conditional": "b05_wide16+cv_auto",
+   "best_fixed": "b05_wide16",
+   "conditional_mean": 1.224539,
+   "fixed_mean": 1.192047,
+   "gain": 0.032492
+  },
+  "fd1ec55c35250ab4f32cb7002547b0f1": {
+   "best_conditional": "b05_wide16+pair_auto",
+   "best_fixed": "b05_wide16",
+   "conditional_mean": 1.243453,
+   "fixed_mean": 1.241513,
+   "gain": 0.00194
+  }
+ },
+ "reason": "selection over this space can only choose among these policies, so no selection procedure can exceed the measured ceiling",
+ "record_sha256": "74c14e61d9e50f394b9d38ec0346c7a54785d41ec4f30c01f3ee2f7736ad03a5",
+ "salts": [
+  "51d2bc6278c08955bf36a720d7d998e2",
+  "fd1ec55c35250ab4f32cb7002547b0f1"
+ ],
+ "sealed": false,
+ "seconds": 83.35,
+ "sesoi": 0.1,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "study": "COND-0"
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.crown3.prereg.v1",
+ "study": "CROWN-3S",
+ "question": "Does a Claude proposer that rewrote its own proposal strategy from its CROWN-2 development record (M1) produce better improvers than the unchanged CROWN-2 proposer (M0), at matched evaluation budget on fresh salts?",
+ "design": {
+  "generations": 6,
+  "lineages_per_salt": 5,
+  "children_per_generation": 12,
+  "arms": {
+   "A": "random mutation",
+   "M0": "CROWN-2 proposer, unchanged",
+   "M1": "CROWN-2 prompt + self-revised strategy",
+   "D": "frozen"
+  },
+  "revision": "one Claude Opus 5.5 call (effort medium) saw only dev scores of the genomes each CROWN-2 arm selected (recomputed locally) and its own selections; never sealed scores. Strategy text frozen below before any CROWN-3 evaluation.",
+  "strategy_sha256": "25f950ca4ac91919a9f72da8ae3cc1c1415b688f018dc33f76ad2cddc7f490c7",
+  "revision_call_cost_usd": 0.055896
+ },
+ "hypotheses": {
+  "H1_primary_self_revision": "mean gens 3-6 sealed(M1)-sealed(M0), 12 lineages, 95% CI lower > 0 and positive on each salt",
+  "H2_revision_grows": "slope(M1-D) - slope(M0-D) CI lower > 0",
+  "H3_M1_vs_random": "M1-A CI lower > 0, both salts",
+  "H4_replicates_crown2": "M0-A CI lower > 0, both salts (fresh-salt replication of CROWN-2 H1)",
+  "H5_M1_lead_over_random_does_not_shrink": "slope(M1-D)-slope(A-D) CI lower > -0.01"
+ },
+ "budget": {
+  "combined_cap_usd": 9.8,
+  "absolute_ceiling_usd": 10.0,
+  "this_ledger_cap_usd": 5.5,
+  "expected_usd": 2.8,
+  "combined_at_freeze_usd": 4.542
+ },
+ "salt_commitments": [
+  "c71bd8d7928cbcf877654d7bb83e6de2bd2fe51bc37fb2616cfa77567a23a43e",
+  "2880503d0c99ef179aab3b97a7da8b36d0f54b0f1a7634536924cb36a1b4436d"
+ ],
+ "code_sha256": {
+  "cain/crown_lab/domain.py": "ee987449ca579b37813a12e64364f0f3f4c8565266f4e284e0f6b2b4b668b61b",
+  "cain/crown_lab/lab.py": "92dcadf7930ad6553d630e37eda6ab22a391b7bb99276e5b5c031c4a4b9fa075",
+  "cain/crown_lab/lab_m3.py": "2467e9b5f4cd18aba5d4b6d5e83150a0f1e6378acd766d87de7e4ebf5a2e6858",
+  "cain/crown_lab/claude_proposer.py": "f3ea58d4afb0f49c97828dd7c38d4b613796a16c47bd9e0b2c38bd8a4a01b8d4",
+  "cain/crown_lab/revise.py": "341728a9e644b562a970f017f96f46f94dde1ae753ffc2b32c68ee280ef2e192",
+  "artifacts/crown/CROWN3S_STRATEGY.json": "9014408696cac075db8f6e96a290022e49d8f8dd7646ff3eaabc3450dbf06294"
+ },
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "amendment_A1": {
+  "frozen_before": "any CROWN-3S row (the first launch wrote none)",
+  "reason": "owner authorized the $2 reserve ('yes proceed', 2026-11-30); the combined host ceiling is $10",
+  "changes": [
+   "5 lineages per salt (10 total) instead of 6, to fit the combined budget",
+   "two-sided 95% t critical value for n lineages (df=n-1)",
+   "guard refuses any call that would push the combined spent+reserved across all host ledgers above $9.80",
+   "a refused call stops the lineage and marks it incomplete (no random fill); incomplete lineages are reported and excluded",
+   "fresh salts (the aborted launch's salts are retired unused)"
+  ],
+  "hypotheses_unchanged": true,
+  "strategy_unchanged_sha256": "25f950ca4ac91919a9f72da8ae3cc1c1415b688f018dc33f76ad2cddc7f490c7"
+ },
+ "retired_salt_commitments": [
+  "c722bc1d1e0682d7cfe5b860bf846fd9afa7ab5191812f5e5065aeef29e43acc",
+  "d470d432a1d5e7030d869bd00d7973e47b3f8ad3d59ffc5e8aebb46d007d4dd3"
+ ]
+}

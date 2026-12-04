@@ -1,0 +1,372 @@
+{
+  "schema": "cain42.intelligence_state_manifest.v1",
+  "generated_at": "2026-11-29T13:42:04Z",
+  "legal_entity": "FIRME AI CORPORATION",
+  "official_name": "CAIN-42 AGI\u2013RSI superorganism",
+  "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+  "public_truth_statuses": {
+    "AGI": "NOT ESTABLISHED",
+    "RSI": "EXPERIMENTAL",
+    "EXTERNAL_INDEPENDENT_REVIEW": "NOT COMPLETED"
+  },
+  "repository": {
+    "path": "/root/cain-studio-platform",
+    "branch": "evolution-79",
+    "head_commit": "df5cde05ce57bb7795576ed3ee588899224421d5",
+    "head_commit_short": "df5cde05c",
+    "head_message": "CIC-2: the admission gate, calibrated \u2014 the capability CIC-1 refused is now inherited exactly (OMEGA-000000923, 10/10)"
+  },
+  "canonical_evolution_state": {
+    "highest_numbered_evolution_before_mission": "E479",
+    "highest_numbered_evolution_entries": [
+      {
+        "bundle": "e479-cdx-capability-dominance-2026-11-29",
+        "seal": "OMEGA-000000915",
+        "verdict": "ALLOWED",
+        "sealed_at": "2026-11-29T12:36:21Z"
+      }
+    ],
+    "latest_sealed_bundle": "cic2-gate-calibration-2026-11-29",
+    "latest_omega_seal": "OMEGA-000000923",
+    "latest_omega_seal_number": 923,
+    "latest_omega_seal_verdict": "ALLOWED",
+    "total_omega_seals": 490,
+    "omega_counts": {
+      "bundles": 490,
+      "sealed_yes": 487,
+      "sealed_no": 3
+    },
+    "latest_independently_reproduced_evolution": "NONE (EXTERNAL INDEPENDENT REVIEW: NOT COMPLETED)",
+    "assigned_mission_evolution_id": "E480-GENESIS"
+  },
+  "rsi_claims_summary": {
+    "total_claims": 383,
+    "status_breakdown": {
+      "NOT_SUPPORTED": 85,
+      "SUPPORTED": 45,
+      "PARTIAL": 33,
+      "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL": 3,
+      "AWAITING_EXTERNAL_REVIEWER": 2,
+      "GOVERNED_SHARED_MEMORY_RSI_SUPPORTED": 2,
+      "CLIENT_ENFORCED_SCOPE_SUPPORTED": 2,
+      "DISCRETE_AST_META_RSI_AND_TRANSFER_PARTIAL": 2,
+      "SURFACES_CONVERGED": 2,
+      "SUPPORTED_BOUNDED": 2,
+      "INTEGRATION": 2,
+      "BOUNDED_MEMORY_EVICTION_SUPPORTED": 1,
+      "TEAM_LEASE_SUPPORTED": 1,
+      "CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED": 1,
+      "TEAM_CONTRACT_SUPPORTED": 1
+    },
+    "not_supported_count": 85,
+    "partial_count": 39,
+    "external_review_completed_count": 0
+  },
+  "public_surfaces": {
+    "three_site_reconciliation": {
+      "caveat": "all three sites are served from one host today: reconciliation proves they serve the same bytes, not that they are independent",
+      "checked_at": 1795918645.912424,
+      "cluster_digest": "4cb66d74c6e9a533680be47255771abe1a8e07871447c27d731ef5f609f1f90b",
+      "sites": {
+        "cain_studio": {
+          "digest": "4cb66d74c6e9a533680be47255771abe1a8e07871447c27d731ef5f609f1f90b",
+          "matches_cluster": true,
+          "reachable": true,
+          "url": "https://cainstudio.online/evidence/daily/latest.json"
+        },
+        "clawx": {
+          "digest": "4cb66d74c6e9a533680be47255771abe1a8e07871447c27d731ef5f609f1f90b",
+          "matches_cluster": true,
+          "reachable": true,
+          "url": "https://clawx.click/evidence/daily/latest.json"
+        },
+        "mcpgate": {
+          "digest": "4cb66d74c6e9a533680be47255771abe1a8e07871447c27d731ef5f609f1f90b",
+          "matches_cluster": true,
+          "reachable": true,
+          "url": "https://mcpgate.online/evidence/daily/latest.json"
+        }
+      },
+      "status": "RECONCILED"
+    },
+    "frontier_release_gate_decision": "NO_GO",
+    "frontier_release_gate_blockers": [
+      "critical tests ran and none failed",
+      "artifacts signed",
+      "public claims map to evidence",
+      "working tree clean"
+    ],
+    "single_host_caveat": "all three sites are served from one host today: reconciliation proves they serve the same bytes, not that they are independent"
+  },
+  "active_daemons": [
+    "cain-accounts.service",
+    "cain-adversarial-worker.service",
+    "cain-agi-rsi-heartbeat.service",
+    "cain-billing.service",
+    "cain-e124-mission.service",
+    "cain-e124-publish.service",
+    "cain-e141-research.service",
+    "cain-etcd-readonly.service",
+    "cain-etcd.service",
+    "cain-marketplace.service",
+    "cain-platform-gateway-green.service",
+    "cain-platform-gateway.service",
+    "cain-portal-feed.service",
+    "cain-sentinel-guardian.service",
+    "cain-suite-host.service",
+    "cain-talos-gate.service",
+    "cain-winboard.service",
+    "clawx-site.service",
+    "e89-pk3-proxyb.service"
+  ],
+  "existing_cognitive_packages": {
+    "cain/maximum_frontier_organism": {
+      "exists": 1,
+      "py_files": 16,
+      "loc": 6741
+    },
+    "cain/cog_inheritance": {
+      "exists": 1,
+      "py_files": 10,
+      "loc": 1443
+    },
+    "cain/intelligence_compounding": {
+      "exists": 1,
+      "py_files": 11,
+      "loc": 1906
+    },
+    "cain/cumulative_intelligence": {
+      "exists": 1,
+      "py_files": 8,
+      "loc": 1310
+    },
+    "cain/organism_loop": {
+      "exists": 1,
+      "py_files": 7,
+      "loc": 1146
+    },
+    "cain/organism_scheduler": {
+      "exists": 1,
+      "py_files": 6,
+      "loc": 1148
+    },
+    "cain/world_model": {
+      "exists": 1,
+      "py_files": 4,
+      "loc": 632
+    },
+    "cain/self_originating": {
+      "exists": 1,
+      "py_files": 7,
+      "loc": 1268
+    },
+    "cain/shared_memory_rsi": {
+      "exists": 1,
+      "py_files": 9,
+      "loc": 2084
+    },
+    "cain/open_ended_composition": {
+      "exists": 1,
+      "py_files": 8,
+      "loc": 831
+    },
+    "cain/capability_acquisition": {
+      "exists": 1,
+      "py_files": 9,
+      "loc": 1366
+    },
+    "cain/governed_evolution": {
+      "exists": 1,
+      "py_files": 7,
+      "loc": 1890
+    },
+    "cain/genesis": {
+      "exists": 1,
+      "py_files": 12,
+      "loc": 2247
+    }
+  },
+  "capability_classifications": [
+    {
+      "subsystem": "Governance Core (OMEGA SEAL + MCPGate + JIT Tokens)",
+      "modules": [
+        "platform-gateway/cain_omega_seal.py",
+        "cain/mcp_proxy.py",
+        "cain/jit_capability.py",
+        "cain/maximum_frontier_organism/governance_bridge.py"
+      ],
+      "classification": "VERIFIED",
+      "loc": 4449,
+      "evidence": "489 OMEGA seals in INDEX.json; single-use WAL ledger, Ed25519 signatures, JIT replay/expiry/revocation tests passing.",
+      "limitation": "Local host signing key (not hardware HSM); no external administrative domain."
+    },
+    {
+      "subsystem": "Memory Core (Ed25519 Hash-Chained Persistent SQLite WAL)",
+      "modules": [
+        "cain/maximum_frontier_organism/engine7_persistent_memory.py",
+        "cain/cog_inheritance/store.py",
+        "cain/organism_loop/store.py"
+      ],
+      "classification": "VERIFIED",
+      "loc": 1443,
+      "evidence": "Hash-chained Ed25519 SQLite stores verified across process restarts in MFO (885) and CIC-1 (922).",
+      "limitation": "Fragmented across 6+ separate study-specific stores prior to E480 unification."
+    },
+    {
+      "subsystem": "World Model Core (Bayesian Causal DAG + Interventional Prediction)",
+      "modules": [
+        "cain/maximum_frontier_organism/engine1_world_model.py",
+        "cain/world_model/domain.py"
+      ],
+      "classification": "EXPERIMENTAL",
+      "loc": 632,
+      "evidence": "MFO Engine 1 implemented; CLW (887) showed closed-loop experience->capability H2/H3 NOT_SUPPORTED.",
+      "limitation": "Disconnected from capability inheritance and competing lineages prior to E480."
+    },
+    {
+      "subsystem": "Capability Discovery & Inheritance Compiler",
+      "modules": [
+        "cain/cog_inheritance/compiler.py",
+        "cain/capability_acquisition/",
+        "cain/organism_loop/"
+      ],
+      "classification": "EXPERIMENTAL",
+      "loc": 1366,
+      "evidence": "CIC-1 (922) achieved 8/9 gates, H1/H3/H4/H5/H6/H7/H9/H10 true, but H2 failed on salt B.",
+      "limitation": "Point-estimate admission bar caused false rejection on salt B; no multi-lineage dependency DAG."
+    },
+    {
+      "subsystem": "Capability Composition Engine",
+      "modules": [
+        "cain/open_ended_composition/",
+        "cain/cumulative_intelligence/composition.py",
+        "cain/cog_inheritance/mechanisms.py"
+      ],
+      "classification": "EXPERIMENTAL",
+      "loc": 831,
+      "evidence": "CIC-1 residual composition gained +0.35 on F3; OEC/OEC-2 NOT_SUPPORTED due to grammar coverage.",
+      "limitation": "Prior studies lacked systematic comparison against naive composition and matched-compute controls in a unified lineage loop."
+    },
+    {
+      "subsystem": "Competing Cognitive Lineages (Population Diversity & Recombination)",
+      "modules": [
+        "cain/maximum_frontier_organism/engine4_rsi.py",
+        "cain/racing_organism/"
+      ],
+      "classification": "IMPLEMENTED",
+      "loc": 745,
+      "evidence": "QD archive in MFO Engine 4 and racing_organism exist separately.",
+      "limitation": "NOT integrated with persistent capability inheritance, composition, or meta-RSI prior to E480."
+    },
+    {
+      "subsystem": "Level-1 / Level-2 / Level-3 Recursive Self-Improvement (Meta-RSI)",
+      "modules": [
+        "cain/maximum_frontier_organism/engine4_rsi.py",
+        "cain/cog_inheritance/research.py",
+        "cain/intelligence_compounding/"
+      ],
+      "classification": "EXPERIMENTAL",
+      "loc": 1906,
+      "evidence": "Level-1 and narrow Level-2 probe-ordering gains observed (CIC-1 H7); Level-3 meta-RSI NOT_DEMONSTRATED (CIC-1 H8).",
+      "limitation": "No multi-generation compounding of the research-improvement process established yet."
+    },
+    {
+      "subsystem": "Collective Intelligence Core (Byzantine Fault-Tolerant Cognition)",
+      "modules": [
+        "cain/maximum_frontier_organism/engine5_collective.py",
+        "cain/shared_memory_rsi/"
+      ],
+      "classification": "EXPERIMENTAL",
+      "loc": 2084,
+      "evidence": "E356 supports governed collective correctness under Byzantine error; SMR/E404M/E405M failed general cognitive superiority.",
+      "limitation": "Governed correctness != general cognitive superiority over best individual or equal-compute baseline."
+    },
+    {
+      "subsystem": "Unified Cognitive Operating System & Continuity Scheduler",
+      "modules": [
+        "cain/maximum_frontier_organism/unified_loop.py",
+        "cain/organism_scheduler/"
+      ],
+      "classification": "IMPLEMENTED",
+      "loc": 1148,
+      "evidence": "Separate loop prototypes exist (MFO, OLC, OSCH, CIC-1) without one unified state model or operational activation bridge.",
+      "limitation": "Primary architectural gap targeted by E480-GENESIS."
+    },
+    {
+      "subsystem": "External Independent Verification & Multi-Host Independence",
+      "modules": [
+        "clawx-site/evidence/*/verify_*_offline.py"
+      ],
+      "classification": "BLOCKED",
+      "loc": 0,
+      "evidence": "Standalone zero-import offline verifiers exist for bundles, but zero external third-party reviewers have executed and attested them.",
+      "limitation": "Requires external human/organization execution; cannot be fabricated internally."
+    }
+  ],
+  "historical_rsi_limitations_and_failures": [
+    {
+      "study": "OEC / OEC-2",
+      "seal": "OMEGA-000000897 / OMEGA-000000899",
+      "verdict": "NOT_SUPPORTED",
+      "category": "composition_ceiling",
+      "finding": "Open-ended composition failed to improve because grammar coverage was the binding constraint (later confirmed by COV-1, OMEGA-000000911)."
+    },
+    {
+      "study": "FDY (Open-World Foundry)",
+      "seal": "OMEGA-000000900",
+      "verdict": "NOT_SUPPORTED",
+      "category": "transfer_and_second_order_rsi_failure",
+      "finding": "H2 first-order transfer, H4 second-order RSI, and H5 equal-resource control all failed."
+    },
+    {
+      "study": "CLW (Closed-Loop World Model)",
+      "seal": "OMEGA-000000887",
+      "verdict": "NOT_SUPPORTED",
+      "category": "experience_to_capability_gap",
+      "finding": "H2 (experience improves capability) and H3 (improved mechanism selects better) both failed on both salts."
+    },
+    {
+      "study": "SMR / E404-M / E405-M / E405-Z",
+      "seal": "OMEGA-000000490..750 (historical)",
+      "verdict": "NOT_SUPPORTED",
+      "category": "historical_rsi_plateau_and_drift",
+      "finding": "Shared-memory multi-agent RSI plateaued or drifted across 5-6 generations against isolated/matched controls."
+    },
+    {
+      "study": "XFR (E458 Abstraction Transfer)",
+      "seal": "OMEGA-000000767",
+      "verdict": "ABSTRACTION_TRANSFER_PARTIAL",
+      "category": "negative_transfer",
+      "finding": "Identity transfer caused negative transfer when agents and task representations were relabelled."
+    },
+    {
+      "study": "CGA (Curriculum Admission)",
+      "seal": "OMEGA-000000793",
+      "verdict": "NOT_SUPPORTED",
+      "category": "weak_verification_forgery",
+      "finding": "A 1-point admission check admitted 21/21 near-miss forgeries and solved 0/2 of 24 sealed tasks."
+    },
+    {
+      "study": "OLC-5 / OLC-6 / OLC-7",
+      "seal": "record-level / unsealed",
+      "verdict": "CORPUS_SATURATION_AND_FLOOR",
+      "category": "constructed_domain_and_benchmark_ceiling",
+      "finding": "31/32 sklearn tabular tasks had base_dev >= 0.85 (ceiling saturation), while 16-feature XOR at 48 rows collapsed to chance (floor)."
+    },
+    {
+      "study": "CIC-1 (Cognitive Inheritance)",
+      "seal": "OMEGA-000000922",
+      "verdict": "NOT_SUPPORTED",
+      "category": "inheritance_gate_miss_and_no_meta_rsi",
+      "finding": "Passed 8/9 gates, failed H2_INHERITANCE on salt B (dev gain 0.0417 < 0.05 point bar), and meta-RSI was NOT_DEMONSTRATED (non-inferior only)."
+    },
+    {
+      "study": "ALL_489_SEALED_STUDIES",
+      "seal": "OMEGA-000000001..000000922",
+      "verdict": "EXTERNAL_REVIEW_NOT_COMPLETED",
+      "category": "missing_external_review_and_same_team_dependency",
+      "finding": "Zero external independent replications completed; all three websites are hosted on one VPS; all studies are same-team evaluated."
+    }
+  ],
+  "diagnosis": "CAIN-42 possesses strong cryptographic governance (OMEGA SEAL, MCPGate, JIT tokens, Ed25519 WAL memory) and 13+ separate experimental cognitive packages, but lacked ONE unified persistent cognitive operating system connecting calibrated capability inheritance, controlled capability composition, competing cognitive lineages, causal world modeling, collective intelligence benchmarking, multi-generation Level-2/Level-3 RSI testing, operational activation, and adversarial self-falsification under one state model."
+}

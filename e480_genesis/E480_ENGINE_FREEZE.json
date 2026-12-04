@@ -1,0 +1,16 @@
+{
+  "schema": "cain42.e480.engine_freeze.v1",
+  "frozen_at": "2026-11-29T14:22:40Z",
+  "prereg_sha256": "b75fb43f90c407c030aa057d286459630d0c5f150846fb95479dc2443f0a346d",
+  "engine": {
+    "cain/intelligence_genesis/__init__.py": "066625c2d505b97a315bfc905ece8a66de9f5263df989557e699e3ef410d7047",
+    "cain/intelligence_genesis/forensic_audit.py": "e5e186c1a43d7ae1b3f0826686c27ffa679ad18cde43aca0b12b85eea51cf93e",
+    "cain/intelligence_genesis/governance.py": "76914d991147ce1f9686e1a131bfee7369bc7d34cc62878334faa4b08613d718",
+    "cain/intelligence_genesis/memory_knowledge.py": "4f437ed8d99c25ca92e095e8008906d33fdb52c65a3eb9d17b8307d3080906ed",
+    "cain/intelligence_genesis/unfamiliar_world.py": "c055703c20d89119772413ae3c71ba0e1a556384c4f23cbf258078f28fa2ca12",
+    "cain/intelligence_genesis/capabilities.py": "6f922d69bda2bf5036785f706c560df1f52214a2d78c98e29edfd5bedeacd4f9",
+    "cain/intelligence_genesis/descendant_runner.py": "f5be9361e884bcded63647214de0b5fe32d7327c0ba2ba3ecf756d3d4aff0837",
+    "cain/intelligence_genesis/evolution_rsi.py": "1b22af80d4f220d062466aaf6aba36610c2d6da543f1cf9a78040f621db31c01",
+    "cain/intelligence_genesis/campaign.py": "f32d4b7325fbdc36f7716b5ed16bfebcb9e271b5898eecb5ef7da101c72f902f"
+  }
+}

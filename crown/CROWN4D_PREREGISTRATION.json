@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.crown4d.prereg.v1",
+ "study": "CROWN-4D",
+ "question": "Can the gain of the CROWN-2 Claude proposer be distilled into a local, model-free proposal prior that keeps beating random mutation on fresh salts, with zero API calls?",
+ "design": {
+  "source": "CROWN-2 rows (sealed OMEGA-000000996): genomes the Claude proposer selected per generation",
+  "arms": {
+   "A": "random mutation",
+   "P": "distilled prior, conditioned on generation/problem size",
+   "PF": "same prior pooled over generations",
+   "D": "frozen"
+  },
+  "generations": 6,
+  "lineages_per_salt": 6,
+  "children_per_generation": 12,
+  "api_calls": 0
+ },
+ "hypotheses": {
+  "H1_distilled_beats_random": "P-A gens 3-6, CI lower>0, positive on each salt",
+  "H2_retains_half_of_claude_gain": "mean P-A >= 0.05727 (half of CROWN-2's +0.11453)",
+  "H3_size_conditioning_matters": "P-PF CI lower>0",
+  "H4_lead_does_not_shrink": "slope(P-D)-slope(A-D) CI lower > -0.01"
+ },
+ "verdict_rule": "DISTILLATION_SUPPORTED iff H1 and H2; PARTIAL iff H1 only; else NOT_SUPPORTED",
+ "note": "The prior is built from selected genomes, which partly reflect selection on CROWN-2 dev tasks; transfer to fresh salts is what is tested. Same task family, near transfer only.",
+ "salt_commitments": [
+  "c1b1cd9d41188050c51ce16067c1ccfc6d0a3dd998a5f4ad71e6e2416b282966",
+  "9e1a7ae0e255cbc112c39b512ffe9b4124171bd9428e606d63bd4736313df7fa"
+ ],
+ "code_sha256": {
+  "cain/crown_lab/domain.py": "ee987449ca579b37813a12e64364f0f3f4c8565266f4e284e0f6b2b4b668b61b",
+  "cain/crown_lab/lab.py": "92dcadf7930ad6553d630e37eda6ab22a391b7bb99276e5b5c031c4a4b9fa075",
+  "cain/crown_lab/lab_d4.py": "15976f685424082e3fc2439fb88ebe48a06cc7ba556ed2aefd11428dfb0c978b",
+  "artifacts/crown/CROWN2_ROWS.json": "7327d146f25ca12f6aff6fa0068426c96fc0566ca488129793443cdee026e96a"
+ },
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+}

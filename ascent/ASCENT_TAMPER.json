@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "case": "verdict",
+      "rejected": true
+    },
+    {
+      "case": "cell",
+      "rejected": true
+    },
+    {
+      "case": "hypothesis",
+      "rejected": true
+    },
+    {
+      "case": "rows",
+      "rejected": true
+    },
+    {
+      "case": "salt",
+      "rejected": true
+    },
+    {
+      "case": "registry",
+      "rejected": true
+    }
+  ],
+  "rejected": 6,
+  "total": 6
+}

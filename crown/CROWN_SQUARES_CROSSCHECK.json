@@ -1,0 +1,660 @@
+{
+ "schema": "cain42.rsi-squares.v1",
+ "built_at": "2026-11-30T03:09:13+00:00",
+ "count": 15,
+ "squares": [
+  {
+   "id": "RSI-SQ-01",
+   "display_number": 1,
+   "metric": "0.665→0.826",
+   "label": "two gains, then a plateau",
+   "plain_english": "On real CLADDER causal-reasoning stories, the organism found and kept two text-normalisation capabilities. Held-out accuracy rose over two generations and a third generation found nothing more to add.",
+   "what_it_shows": "Held-out accuracy 0.665 → 0.706 → 0.826 → 0.826 (primary salt); replication 0.656 → 0.699 → 0.839 → 0.839.",
+   "what_it_does_not_show": "It does not show third-order improvement: the RSI-3 test tied (NOT_SUPPORTED). The candidate grammar is human-declared.",
+   "verdict": "ORGANISM_CYCLE_VERIFIED",
+   "limits": [
+    "surface normalisation only",
+    "declared candidate grammar",
+    "constructed surfaces",
+    "record-level verifier",
+    "RSI-3 is single-step"
+   ],
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/verify_org1_offline.py"
+   ],
+   "seal": "OMEGA-000000930",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T14:02:21Z",
+   "merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "held-out accuracy by generation",
+    "x": [
+     "G0",
+     "G1",
+     "G2",
+     "G3"
+    ],
+    "series": {
+     "primary": [
+      0.6648,
+      0.7063,
+      0.8258,
+      0.8258
+     ],
+     "replication": [
+      0.6555,
+      0.6992,
+      0.8391,
+      0.8391
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-02",
+   "display_number": 2,
+   "metric": "0.36→1.00",
+   "label": "sealed coverage",
+   "plain_english": "A meta-research policy chose which mechanisms to try on each task. Two rounds of improving that policy took sealed task coverage from about a third to all of it.",
+   "what_it_shows": "Sealed coverage 0.361 → 0.667 → 1.000 (salt 1) and 0.333 → 0.667 → 1.000 (salt 2), with fewer evaluations per task after the first round.",
+   "what_it_does_not_show": "Coverage hit 1.00, so a third round could not show anything (RSI-3 plateau). Applying the same meta-operator twice is cumulative iteration, not an improved improver. Constructed boolean task families.",
+   "verdict": "RSI1_RSI2_CUMULATIVE_META_SUPPORTED_RSI3_PLATEAU",
+   "limits": null,
+   "bundle": "iop2-meta-research-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/iop2-meta-research-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/iop2-meta-research-2026-11-29/verify_iop2_offline.py"
+   ],
+   "seal": "OMEGA-000000931",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T14:22:36Z",
+   "merkle_root": "d58080e678da227800f3118c3a4608f513f6f27c780e9c6c711d1280c031a2e8",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "sealed coverage by meta-generation",
+    "x": [
+     "base",
+     "meta1",
+     "meta2"
+    ],
+    "series": {
+     "salt 1": [
+      0.3611,
+      0.6667,
+      1.0
+     ],
+     "salt 2": [
+      0.3333,
+      0.6667,
+      1.0
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-03",
+   "display_number": 3,
+   "metric": "+0.037–0.046",
+   "label": "the process improved",
+   "plain_english": "Three independent lineages each generated their next research policy from their own measurements. The error-driven policy beat its predecessor on fresh sealed tasks in all three.",
+   "what_it_shows": "+0.0395 / +0.0372 / +0.0455 sealed accuracy at 0.86× the marginal cost; the process-selected policy beat a hand-written constant by 4.4–5.3 points.",
+   "what_it_does_not_show": "Re-applying the generator did not compound (NOT_SUPPORTED); pooling three lineages added nothing. Program language and cost model are operator-authored.",
+   "verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL",
+   "limits": null,
+   "bundle": "meta-meta-recursive-improvement-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/verify_meta_offline.py"
+   ],
+   "seal": "OMEGA-000000937",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T14:42:20Z",
+   "merkle_root": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+   "integrity": "MERKLE_MATCH",
+   "chart": null,
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-04",
+   "display_number": 4,
+   "metric": "1 vs 6",
+   "label": "one measurement, not six (not replicated)",
+   "plain_english": "A value-of-information policy found the same verified capability with one measurement where the fixed policy needed six.",
+   "what_it_shows": "RSI-2 supported in ORG-1: 1 measurement vs 6 for the same admitted capability.",
+   "what_it_does_not_show": "It is one comparison, not a replicated rate; a second-level version (v2) tied v1. The headline counts measurements, not independent studies.",
+   "verdict": "ORGANISM_CYCLE_VERIFIED",
+   "limits": [
+    "surface normalisation only",
+    "declared candidate grammar",
+    "constructed surfaces",
+    "record-level verifier",
+    "RSI-3 is single-step"
+   ],
+   "bundle": "org1-cognitive-organism-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/org1-cognitive-organism-2026-11-29/verify_org1_offline.py"
+   ],
+   "seal": "OMEGA-000000930",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T14:02:21Z",
+   "merkle_root": "20c54b3f21afa3ba234ce0bffbc88f2a188f42c4b9230adcc9bd3f0ce508551b",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "measurements to find the capability",
+    "x": [
+     "fixed policy",
+     "VOI policy"
+    ],
+    "series": {
+     "measurements": [
+      6,
+      1
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-05",
+   "display_number": 5,
+   "metric": "+0.103",
+   "label": "warm start, at budget 2 only",
+   "plain_english": "Starting the operator search from an inherited operator helped when the search budget was tiny, and stopped helping as soon as a cold search had a few more tries.",
+   "what_it_shows": "Inherit − fresh on sealed D5: +0.103 at 2 evaluations, −0.027 at 4 and 8, 0.000 at 16 and 32.",
+   "what_it_does_not_show": "The advantage is a window, not a curve (H2 failed). Inheritance here is a starting-point saving, not a capability multiplier.",
+   "verdict": "PARTIAL",
+   "limits": [
+    "constructed boolean families",
+    "operator-declared neighbourhood and global space",
+    "the warm-start advantage is a window at B=2, not a monotone curve (H2 failed)",
+    "the guarded operator is an engineering fix, not a capability claim",
+    "one host, 0 model calls, no external reviewer"
+   ],
+   "bundle": "synth2-inheritance-budget-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/verify_synth2_offline.py",
+    "https://clawx.click/evidence/synth2-inheritance-budget-2026-11-29/verify_synth_core.py"
+   ],
+   "seal": "OMEGA-000000968",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T19:37:16Z",
+   "merkle_root": "1ae7844c47bdccfd360493800659f7477f7f0796a5e6f03f432c7239caf17f33",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "inherit − fresh (sealed D5) by search budget",
+    "x": [
+     "2",
+     "4",
+     "8",
+     "16",
+     "32"
+    ],
+    "series": {
+     "difference": [
+      0.1029,
+      -0.0273,
+      -0.0273,
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-06",
+   "display_number": 6,
+   "metric": "+0.099",
+   "label": "synthesised operator vs equal search",
+   "plain_english": "The organism built a new search operator (a lookup table constructed from measured errors) that its declared library could not express, and it beat an equally funded search without it.",
+   "what_it_shows": "D3 sealed: synthesised 0.960, equal-budget untargeted search 0.860 (+0.099), declared improver 0.730, random-table control 0.836.",
+   "what_it_does_not_show": "Inheriting the operator missed its +0.05 gate by 0.0005, and it regressed DNF2 by −0.098. The table primitive is constructed from residuals, not invented from nothing.",
+   "verdict": "PARTIAL",
+   "limits": [
+    "constructed boolean families",
+    "operator-declared genome library",
+    "two committed salts, one host, 0 model calls",
+    "inheritance is a warm start, not open-ended compounding",
+    "DNF2 is a measured regression",
+    "external review NOT OBTAINED",
+    "the evidence key is self-generated"
+   ],
+   "bundle": "synth-synthesized-operator-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/verify_synth_offline.py"
+   ],
+   "seal": "OMEGA-000000949",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T16:57:33Z",
+   "merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "sealed D3 accuracy",
+    "x": [
+     "declared",
+     "random table",
+     "no table",
+     "equal search",
+     "synthesised"
+    ],
+    "series": {
+     "accuracy": [
+      0.73,
+      0.836,
+      0.849,
+      0.86,
+      0.96
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-07",
+   "display_number": 7,
+   "metric": "369 / 510",
+   "label": "synthesis (≈tie at equal compute)",
+   "plain_english": "Writing new procedures solved many more held-out tasks than picking from a fixed library, but most of that gain disappears when both get the same compute.",
+   "what_it_shows": "Open synthesis 369 / 510 held-out vs 200 for library selection; at equal compute 208 vs 200.",
+   "what_it_does_not_show": "At matched compute it is approximately a tie. Constructed tasks.",
+   "verdict": null,
+   "limits": null,
+   "bundle": "e93-vagi-evidence-2026-11-18",
+   "bundle_url": "https://clawx.click/evidence/e93-vagi-evidence-2026-11-18/",
+   "verifiers": [
+    "https://clawx.click/evidence/e93-vagi-evidence-2026-11-18/verify_e93_offline.py"
+   ],
+   "seal": null,
+   "seal_verdict": null,
+   "sealed_at": null,
+   "merkle_root": null,
+   "integrity": "NO_SEAL_FOUND",
+   "chart": {
+    "label": "held-out tasks solved (of 510)",
+    "x": [
+     "library",
+     "synthesis @ equal compute",
+     "synthesis"
+    ],
+    "series": {
+     "solved": [
+      200,
+      208,
+      369
+     ]
+    }
+   },
+   "maturity": "INDEX",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-08",
+   "display_number": 8,
+   "metric": "0 → 79/90",
+   "label": "composition, unseen",
+   "plain_english": "On a frozen set of tasks that needed procedures it had never seen, one improvement to the harness took the organism from solving none to solving most.",
+   "what_it_shows": "0 / 90 → 79 / 90 on the frozen held-out set; two other candidate improvements were rejected.",
+   "what_it_does_not_show": "It is a configuration change, not a weight update, on constructed composition tasks.",
+   "verdict": "ALLOWED",
+   "limits": null,
+   "bundle": "e95-recursive-intelligence-2026-11-18",
+   "bundle_url": "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/",
+   "verifiers": [
+    "https://clawx.click/evidence/e95-recursive-intelligence-2026-11-18/verify_e95_offline.py"
+   ],
+   "seal": "OMEGA-000000070",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-23T21:11:24Z",
+   "merkle_root": "manifest-sha256:04214ed8f2d97fa006138ec17f73edd16b9af4d6701ea91d076676fcc8447407",
+   "integrity": "SEALED_ROOT_NOT_RECHECKED",
+   "chart": {
+    "label": "held-out tasks solved (of 90)",
+    "x": [
+     "before",
+     "after"
+    ],
+    "series": {
+     "solved": [
+      0,
+      79
+     ]
+    }
+   },
+   "maturity": "SEALED",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-09",
+   "display_number": 9,
+   "metric": "35 / 48",
+   "label": "tier-8 RSI",
+   "plain_english": "After fixing a bug that made every tier-8 'success' score zero, the governed self-improvement loop solved most sealed tasks, including 5 of 6 eight-concept tasks.",
+   "what_it_shows": "Main 35 / 48 vs fixed/flat 22, random 15, frozen 6; tier-8 5 / 6; tiers 12 and 16 0 / 6. Seed 131 replication: 35 / 48.",
+   "what_it_does_not_show": "Meta-level strategy selection was neutral (main = plan). The policy space is designed; the active input generator uses the true program to choose rows. Not unrestricted RSI.",
+   "verdict": "ALLOWED",
+   "limits": null,
+   "bundle": "e135-rsi-2026-11-21",
+   "bundle_url": "https://clawx.click/evidence/e135-rsi-2026-11-21/",
+   "verifiers": [
+    "https://clawx.click/evidence/e135-rsi-2026-11-21/verify_e135_offline.py"
+   ],
+   "seal": "OMEGA-000000075",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-23T21:11:26Z",
+   "merkle_root": "1e3b573e767bf26bcb67d9149b8ad0e5a1993522c9169aad9d8272c7df706161",
+   "integrity": "SEALED_ROOT_NOT_RECHECKED",
+   "chart": {
+    "label": "sealed tasks solved (of 48)",
+    "x": [
+     "frozen",
+     "random",
+     "fixed",
+     "main"
+    ],
+    "series": {
+     "solved": [
+      6,
+      15,
+      22,
+      35
+     ]
+    }
+   },
+   "maturity": "SEALED",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-10",
+   "display_number": 10,
+   "metric": "8 → 35",
+   "label": "two generations, then a cap",
+   "plain_english": "The system wrote its own library of reusable program pieces from its solved tasks. Each generation reached deeper programs until the library hit its size limit.",
+   "what_it_shows": "Sealed tasks fully solved 8 → 28 → 35 → 35; library 21 → 35 → 67 → 96 entries; max depth 1 → 2 → 4 → 8.",
+   "what_it_does_not_show": "Growth stopped at generation 2 because the library cap (96) was reached — a bounded result, not unbounded or exponential RSI. Constructed integer-rule domain.",
+   "verdict": "ALLOWED",
+   "limits": null,
+   "bundle": "e129-rsi-2026-11-21",
+   "bundle_url": "https://clawx.click/evidence/e129-rsi-2026-11-21/",
+   "verifiers": [
+    "https://clawx.click/evidence/e129-rsi-2026-11-21/verify_e129_offline.py"
+   ],
+   "seal": "OMEGA-000000071",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-23T21:11:24Z",
+   "merkle_root": "07fdca497a5cc021802919dbec73fee81f422ea3cfc17aa4ee23de49e5782c3f",
+   "integrity": "SEALED_ROOT_NOT_RECHECKED",
+   "chart": {
+    "label": "sealed tasks solved (of 48)",
+    "x": [
+     "G0",
+     "G1",
+     "G2",
+     "G3"
+    ],
+    "series": {
+     "solved": [
+      8,
+      28,
+      35,
+      35
+     ]
+    }
+   },
+   "maturity": "SEALED",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-11",
+   "display_number": 11,
+   "metric": "5 → 24",
+   "label": "the curriculum",
+   "plain_english": "Four agents with one shared governed memory chose which experiment to run next by what it would unlock. The curriculum reached the oracle's ceiling; random choice did not.",
+   "what_it_shows": "Unlock curriculum sealed curve 5 → 16 → 24 (salt 1), 3 → 19 → 24 (salt 2); random 6 and 5; isolated agents 0 and 0.",
+   "what_it_does_not_show": "Shards and the cross-shard task design are constructed, so the shared/isolated gap is structural. The curriculum is one fixed heuristic, not a learned policy.",
+   "verdict": "CURRICULUM_GOVERNED_RSI_SUPPORTED",
+   "limits": [
+    "constructed permutation microcosm, not LLM agents",
+    "shards and cross-shard sealed composition are designed",
+    "designed one-step unlock heuristic, not a learned policy",
+    "two salts on one host",
+    "not general RSI, no third-party audit"
+   ],
+   "bundle": "cgo-curriculum-organism-2026-11-28",
+   "bundle_url": "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/",
+   "verifiers": [
+    "https://clawx.click/evidence/cgo-curriculum-organism-2026-11-28/verify_curriculum_offline.py"
+   ],
+   "seal": "OMEGA-000000782",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-28T15:06:43Z",
+   "merkle_root": "b8912f542cdb606a257a03a31a2a3d384b1962d44b7f03cf295952a016da514b",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "sealed tasks solved (of 24)",
+    "x": [
+     "gen 1",
+     "gen 2",
+     "gen 3"
+    ],
+    "series": {
+     "unlock salt 1": [
+      5,
+      16,
+      24
+     ],
+     "unlock salt 2": [
+      3,
+      19,
+      24
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-12",
+   "display_number": 12,
+   "metric": "0.588 → 0.874",
+   "label": "surface robustness",
+   "plain_english": "The causal-question solver failed when questions were reworded. A verified surface-normalisation capability recovered most of the loss without hurting the original wording.",
+   "what_it_shows": "Combined paraphrase family: 0.588 → 0.874 (salt 1), 0.587 → 0.876 (salt 2); original wording kept at 0.897 / 0.884; 240-task operational replay 0.600 → 0.800.",
+   "what_it_does_not_show": "The synonym map is finite and hand-specified. The per-query-type meta-policy (H8) lost 5.2 points and was not promoted. CLADDER is public, so familiarity cannot be excluded.",
+   "verdict": "SURFACE_INVARIANT_CAPABILITY_SUPPORTED",
+   "limits": [
+    "CLADDER is a public benchmark; the solver is symbolic and no weights are trained, but benchmark familiarity cannot be excluded.",
+    "The synonym map is finite and hand-specified; this is a capability layer, not general language understanding.",
+    "Nine-fact multi-mediator questions are left unreordered.",
+    "Two salts share one host and one dataset family; no external reviewer.",
+    "The per-query-type meta-policy is a published negative.",
+    "Operational activation is a 240-task replay, not a customer deployment or an automatic policy update."
+   ],
+   "bundle": "acx-surface-invariant-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/acx-surface-invariant-2026-11-29/verify_acx_offline.py"
+   ],
+   "seal": "OMEGA-000000880",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T02:43:53Z",
+   "merkle_root": "c3c6f39a2b724827f0dbc17ea76bf39f0f69afea4c44741e6ba469f5683fe06e",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "accuracy on reworded questions",
+    "x": [
+     "before",
+     "after"
+    ],
+    "series": {
+     "salt 1": [
+      0.5877,
+      0.8735
+     ],
+     "salt 2": [
+      0.5872,
+      0.8755
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-13",
+   "display_number": 13,
+   "metric": "24/24 vs 11/24",
+   "label": "capability acquisition",
+   "plain_english": "A SAT prover acquired a better branching rule from a declared grammar, admitted only after it was sound, useful and re-executed by a second process.",
+   "what_it_shows": "Sealed in-family: 24 / 24 and 23 / 24 vs the incumbent 11 / 24 and 13 / 24 (McNemar b=23, c=0, p=2.4e-7); unseen 4-SAT 21 and 18 vs 9 and 10.",
+   "what_it_does_not_show": "The rule grammar is human-designed; transfer is near (same generator); composition did not exceed the single best rule.",
+   "verdict": "CAPABILITY_ACQUISITION_AND_COMPOSITION_SUPPORTED",
+   "limits": null,
+   "bundle": "capa-capability-acquisition-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/capa-capability-acquisition-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/capa-capability-acquisition-2026-11-29/verify_capa_offline.py"
+   ],
+   "seal": "OMEGA-000000877",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T02:23:47Z",
+   "merkle_root": "083511d6763beee7335db31880c1e98fdcef275ce13470b9d9df7cb81bef8d02",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "sealed instances solved (of 24)",
+    "x": [
+     "incumbent",
+     "acquired"
+    ],
+    "series": {
+     "salt 1": [
+      11,
+      24
+     ],
+     "salt 2": [
+      13,
+      23
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-14",
+   "display_number": 14,
+   "metric": "24→49 / 28→52",
+   "label": "level 1 real; level 2 not",
+   "plain_english": "Inheriting verified capabilities doubled how many the next search could find. Smarter ways of organising that search added nothing beyond a random control.",
+   "what_it_shows": "Verified capabilities, generations 1–4: frozen 24 / 28, inheritance 49 / 52; abstraction 52 / 50, ordering 52 / 50, charged meta 52 / 50; random-generalisation control 54 / 51.",
+   "what_it_does_not_show": "Level 2 (improving the improvement procedure) was not established: the gain is the extra candidates, not their structure. Verdict NOT_SUPPORTED.",
+   "verdict": "NOT_SUPPORTED",
+   "limits": null,
+   "bundle": "prs-pure-rsi-genesis-2026-11-29",
+   "bundle_url": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "verifiers": [
+    "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/verify_prs_offline.py"
+   ],
+   "seal": "OMEGA-000000947",
+   "seal_verdict": "ALLOWED",
+   "sealed_at": "2026-11-29T16:52:14Z",
+   "merkle_root": "c0ebb3101b4b9f3961a0a1fdeccfac4daed04d65bf0057d693b3f8afd9e2516d",
+   "integrity": "MERKLE_MATCH",
+   "chart": {
+    "label": "verified capabilities (salt 1)",
+    "x": [
+     "frozen",
+     "inherit",
+     "abstract",
+     "order",
+     "meta",
+     "random"
+    ],
+    "series": {
+     "capabilities": [
+      24,
+      49,
+      52,
+      52,
+      52,
+      54
+     ]
+    }
+   },
+   "maturity": "CONTROLLED_RESULT",
+   "external_replication": "NONE"
+  },
+  {
+   "id": "RSI-SQ-15",
+   "display_number": 15,
+   "metric": "482",
+   "label": "studies, 102 negative",
+   "plain_english": "CAIN-42 keeps one index of its own sealed studies and classifies each by its verdict, including the ones that failed.",
+   "what_it_shows": "The state index currently holds 506 studies: PARTIAL 39, REPORTED 52, VERIFIED_BOUNDED 259, NEGATIVE 105, MEASURED 11, UNCLASSIFIED 40.",
+   "what_it_does_not_show": "These are CAIN-42's own studies, not literature, and they were run and checked by the same team; none has an external reproduction.",
+   "verdict": null,
+   "limits": null,
+   "bundle": null,
+   "bundle_url": "https://cainstudio.online/rsi-research-lab.html",
+   "verifiers": [],
+   "seal": null,
+   "seal_verdict": null,
+   "sealed_at": null,
+   "merkle_root": null,
+   "integrity": "RECOMPUTED_FROM_STATE_INDEX",
+   "chart": {
+    "label": "studies by verdict class",
+    "x": [
+     "PARTIAL",
+     "REPORTED",
+     "VERIFIED_BOUNDED",
+     "NEGATIVE",
+     "MEASURED",
+     "UNCLASSIFIED"
+    ],
+    "series": {
+     "studies": [
+      39,
+      52,
+      259,
+      105,
+      11,
+      40
+     ]
+    }
+   },
+   "maturity": "INDEX",
+   "external_replication": "NONE",
+   "recomputed": {
+    "studies": 506,
+    "negative": 105,
+    "counts": {
+     "PARTIAL": 39,
+     "REPORTED": 52,
+     "VERIFIED_BOUNDED": 259,
+     "NEGATIVE": 105,
+     "MEASURED": 11,
+     "UNCLASSIFIED": 40
+    },
+    "generated_at": "2026-11-29T23:30:33Z"
+   },
+   "display_matches_index": false
+  }
+ ],
+ "status": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL",
+ "note": "Historical sealed evidence. Integrity is re-checked at build time against the public OMEGA seal index; no square has an external replication.",
+ "registry_sha256": "a46d85a4a6175856870b407c91928ecc8669e15ae3d62b06a4ca7c296256935f"
+}

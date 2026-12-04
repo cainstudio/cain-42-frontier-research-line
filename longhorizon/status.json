@@ -1,0 +1,11 @@
+{
+ "elapsed_s": 86396.5,
+ "entries": 1440,
+ "head": "3b05f023bafb1964dc003b5c08e15952b7a691b6b9e5977c0530425a5c1784fa",
+ "last_acc": 0.835,
+ "pid": 2973713,
+ "public_key": "46dbfd8f6c2916f87cfe8e48a8b85ce63afe758f12197579484d2b9e0e3af3b6",
+ "run_id": "LH-24H-2026-12-01",
+ "started_at": 1796168353.6522775,
+ "target": 1440
+}

@@ -1,0 +1,15 @@
+{
+ "ended": "2026-11-30T19:29:42Z",
+ "entries": 720,
+ "head": "22a5b74e2239beaa05514d0afc4ff310d4aa1406b113bd412261a2b8aed53400",
+ "interval_s": 60,
+ "log": "run-LH-12H-2026-11-30.jsonl",
+ "merkle_root": "448a7cb08a69a89b3be768bb28850c19cc07a7212afc7d6ce1cbfde851163714",
+ "minutes_target": 720,
+ "public_key": "46dbfd8f6c2916f87cfe8e48a8b85ce63afe758f12197579484d2b9e0e3af3b6",
+ "run_id": "LH-12H-2026-11-30",
+ "schema": "cain42.longhorizon.v1",
+ "started": "2026-11-30T07:30:42Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verifier": "verify_offline.py"
+}

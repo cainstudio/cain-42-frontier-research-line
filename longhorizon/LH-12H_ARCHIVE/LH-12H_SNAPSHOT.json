@@ -1,0 +1,74 @@
+{
+ "bundle": "longhorizon-LH-12H-2026-11-30",
+ "checkpoints": [
+  {
+   "experiments": 1,
+   "mean_acc": 0.87,
+   "minute": 0,
+   "workers": 1
+  },
+  {
+   "experiments": 16,
+   "mean_acc": 0.8481,
+   "minute": 15,
+   "workers": 1
+  },
+  {
+   "experiments": 31,
+   "mean_acc": 0.845,
+   "minute": 30,
+   "workers": 1
+  },
+  {
+   "experiments": 61,
+   "mean_acc": 0.8446,
+   "minute": 60,
+   "workers": 1
+  },
+  {
+   "experiments": 121,
+   "mean_acc": 0.8449,
+   "minute": 120,
+   "workers": 1
+  },
+  {
+   "experiments": 241,
+   "mean_acc": 0.8445,
+   "minute": 240,
+   "workers": 1
+  },
+  {
+   "experiments": 361,
+   "mean_acc": 0.8434,
+   "minute": 360,
+   "workers": 1
+  },
+  {
+   "experiments": 481,
+   "mean_acc": 0.8442,
+   "minute": 480,
+   "workers": 1
+  },
+  {
+   "experiments": 601,
+   "mean_acc": 0.8442,
+   "minute": 600,
+   "workers": 1
+  }
+ ],
+ "complete": true,
+ "ended": "2026-11-30T19:29:42Z",
+ "entries": 720,
+ "h1": "Five hours, sealed and replayable",
+ "head": "22a5b74e2239beaa05514d0afc4ff310d4aa1406b113bd412261a2b8aed53400",
+ "hours": 11.983333333333333,
+ "max_acc": 0.905,
+ "mean_acc": 0.8440694444444444,
+ "pids": 1,
+ "root": "448a7cb08a69a89b3be768bb28850c19cc07a7212afc7d6ce1cbfde851163714",
+ "started": "2026-11-30T07:30:42Z",
+ "summary": "A governed CAIN-42 process ran 11.98 hours, wrote 720 signed checkpoints and the record verifies offline.",
+ "target": 720,
+ "verified": true,
+ "verify_line": "720 entries \u00b7 chain OK \u00b7 problems 0"
+}

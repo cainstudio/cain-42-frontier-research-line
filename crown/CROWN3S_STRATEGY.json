@@ -1,0 +1,328 @@
+{
+ "schema": "cain42.crown3.strategy.v1",
+ "diagnosis": "My selections clearly beat the random baseline on small problems (6-8 blocks). The gap narrowed steadily as size grew. By 14-16 blocks my scores fell close to the baseline's, and in a few lineages the baseline matched or beat them. My proposals converged early on a narrow region: pop=64, xp=0.95, one- or two-point crossover, mut 0.25-0.5, tour 2-4, elite 1-4, stall 0-600. I then spent later generations shuffling small genes (elite, stall, tour, one vs two-point) around that point. Population size was never pushed above 64, although trap functions need population to grow with the number of blocks for building blocks to be supplied and mixed. So the method stopped adapting to scale. Short restarts (stall 150-300) and mut 1.0 lineages tended to do worse at large sizes. Restarts discard partly assembled blocks, and high mutation destroys solved traps. Low-disruption tight-linkage crossover (one/two-point) with high xp was consistently good and should be kept.",
+ "strategy": "Traps reward preserving contiguous blocks. Always use xt=one or two, xp 0.9-1.0. Never use uniform. Keep elite 1-2.\n\nBy size:\n- 6-8 blocks: pop 48-64, mut 0.25-0.5, tour 3-4, stall 600 or 0.\n- 10-12 blocks: pop 64-96, mut 0.25-0.5, tour 3-4, stall 0 or >=1000.\n- 14+ blocks: pop 96-160, mut 0.1-0.25, tour 3-5, stall 0. Restarts waste the 3000-eval budget, and mutation >=0.75 destroys solved blocks.\n\nDo not keep population fixed as size grows. Scale pop roughly with block count, about 6-10 x blocks, capped by the budget so at least 20 generations remain.\n\nEach generation, split the 12 proposals:\n- 4 exploit the parent with one small change.\n- 4 step pop upward, by 1.5x and 2x the parent, with mut lowered by one step.\n- 2 try the opposite scale, a smaller pop with higher tour.\n- 2 test a different stall/tour combination.\n\nAvoid spending many proposals on elite or one-vs-two-point swaps; their effects are small. If the score drops as size grows, change pop and mut first, before other genes.",
+ "call": {
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "stop_reason": "end_turn",
+  "input_tokens": 7509,
+  "output_tokens": 1293,
+  "cost_usd": 0.055896,
+  "request_id": "req_011ChYmpjSmJiqD3nVQzxWRx"
+ },
+ "dev_record_shown": {
+  "a66eae-0": {
+   "gen1_blocks6": {
+    "A": 0.3056,
+    "M": 0.6944
+   },
+   "gen2_blocks8": {
+    "A": 0.4375,
+    "M": 0.5833
+   },
+   "gen3_blocks10": {
+    "A": 0.4333,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.4167,
+    "M": 0.5694
+   },
+   "gen5_blocks14": {
+    "A": 0.3929,
+    "M": 0.4762
+   },
+   "gen6_blocks16": {
+    "A": 0.3854,
+    "M": 0.4271
+   }
+  },
+  "a66eae-1": {
+   "gen1_blocks6": {
+    "A": 0.5556,
+    "M": 0.6667
+   },
+   "gen2_blocks8": {
+    "A": 0.5417,
+    "M": 0.6042
+   },
+   "gen3_blocks10": {
+    "A": 0.45,
+    "M": 0.5333
+   },
+   "gen4_blocks12": {
+    "A": 0.4306,
+    "M": 0.5
+   },
+   "gen5_blocks14": {
+    "A": 0.369,
+    "M": 0.4286
+   },
+   "gen6_blocks16": {
+    "A": 0.375,
+    "M": 0.4896
+   }
+  },
+  "a66eae-2": {
+   "gen1_blocks6": {
+    "A": 0.3889,
+    "M": 0.6944
+   },
+   "gen2_blocks8": {
+    "A": 0.3125,
+    "M": 0.6042
+   },
+   "gen3_blocks10": {
+    "A": 0.3167,
+    "M": 0.6
+   },
+   "gen4_blocks12": {
+    "A": 0.3333,
+    "M": 0.5278
+   },
+   "gen5_blocks14": {
+    "A": 0.3929,
+    "M": 0.4643
+   },
+   "gen6_blocks16": {
+    "A": 0.2917,
+    "M": 0.4583
+   }
+  },
+  "a66eae-3": {
+   "gen1_blocks6": {
+    "A": 0.3889,
+    "M": 0.6944
+   },
+   "gen2_blocks8": {
+    "A": 0.3542,
+    "M": 0.6875
+   },
+   "gen3_blocks10": {
+    "A": 0.3333,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.3889,
+    "M": 0.5278
+   },
+   "gen5_blocks14": {
+    "A": 0.3214,
+    "M": 0.4524
+   },
+   "gen6_blocks16": {
+    "A": 0.2917,
+    "M": 0.4167
+   }
+  },
+  "a66eae-4": {
+   "gen1_blocks6": {
+    "A": 0.4444,
+    "M": 0.6944
+   },
+   "gen2_blocks8": {
+    "A": 0.3125,
+    "M": 0.6875
+   },
+   "gen3_blocks10": {
+    "A": 0.3667,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.375,
+    "M": 0.5139
+   },
+   "gen5_blocks14": {
+    "A": 0.3333,
+    "M": 0.4643
+   },
+   "gen6_blocks16": {
+    "A": 0.3958,
+    "M": 0.4167
+   }
+  },
+  "a66eae-5": {
+   "gen1_blocks6": {
+    "A": 0.3333,
+    "M": 0.6111
+   },
+   "gen2_blocks8": {
+    "A": 0.4792,
+    "M": 0.6875
+   },
+   "gen3_blocks10": {
+    "A": 0.4167,
+    "M": 0.55
+   },
+   "gen4_blocks12": {
+    "A": 0.4306,
+    "M": 0.5278
+   },
+   "gen5_blocks14": {
+    "A": 0.4762,
+    "M": 0.4524
+   },
+   "gen6_blocks16": {
+    "A": 0.4479,
+    "M": 0.4583
+   }
+  },
+  "cfa684-0": {
+   "gen1_blocks6": {
+    "A": 0.4444,
+    "M": 0.75
+   },
+   "gen2_blocks8": {
+    "A": 0.3542,
+    "M": 0.6458
+   },
+   "gen3_blocks10": {
+    "A": 0.3667,
+    "M": 0.55
+   },
+   "gen4_blocks12": {
+    "A": 0.3472,
+    "M": 0.5
+   },
+   "gen5_blocks14": {
+    "A": 0.4524,
+    "M": 0.4643
+   },
+   "gen6_blocks16": {
+    "A": 0.3854,
+    "M": 0.4479
+   }
+  },
+  "cfa684-1": {
+   "gen1_blocks6": {
+    "A": 0.5,
+    "M": 0.6111
+   },
+   "gen2_blocks8": {
+    "A": 0.375,
+    "M": 0.5625
+   },
+   "gen3_blocks10": {
+    "A": 0.35,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.3333,
+    "M": 0.5278
+   },
+   "gen5_blocks14": {
+    "A": 0.3214,
+    "M": 0.5595
+   },
+   "gen6_blocks16": {
+    "A": 0.25,
+    "M": 0.4479
+   }
+  },
+  "cfa684-2": {
+   "gen1_blocks6": {
+    "A": 0.4167,
+    "M": 0.6111
+   },
+   "gen2_blocks8": {
+    "A": 0.3958,
+    "M": 0.5625
+   },
+   "gen3_blocks10": {
+    "A": 0.4333,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.4444,
+    "M": 0.5278
+   },
+   "gen5_blocks14": {
+    "A": 0.369,
+    "M": 0.4881
+   },
+   "gen6_blocks16": {
+    "A": 0.3125,
+    "M": 0.4167
+   }
+  },
+  "cfa684-3": {
+   "gen1_blocks6": {
+    "A": 0.3889,
+    "M": 0.75
+   },
+   "gen2_blocks8": {
+    "A": 0.3958,
+    "M": 0.5833
+   },
+   "gen3_blocks10": {
+    "A": 0.35,
+    "M": 0.5667
+   },
+   "gen4_blocks12": {
+    "A": 0.4306,
+    "M": 0.5556
+   },
+   "gen5_blocks14": {
+    "A": 0.3452,
+    "M": 0.4524
+   },
+   "gen6_blocks16": {
+    "A": 0.375,
+    "M": 0.4167
+   }
+  },
+  "cfa684-4": {
+   "gen1_blocks6": {
+    "A": 0.4444,
+    "M": 0.6111
+   },
+   "gen2_blocks8": {
+    "A": 0.3125,
+    "M": 0.7292
+   },
+   "gen3_blocks10": {
+    "A": 0.4333,
+    "M": 0.65
+   },
+   "gen4_blocks12": {
+    "A": 0.375,
+    "M": 0.5417
+   },
+   "gen5_blocks14": {
+    "A": 0.4048,
+    "M": 0.4405
+   },
+   "gen6_blocks16": {
+    "A": 0.3958,
+    "M": 0.4583
+   }
+  },
+  "cfa684-5": {
+   "gen1_blocks6": {
+    "A": 0.4444,
+    "M": 0.6667
+   },
+   "gen2_blocks8": {
+    "A": 0.3542,
+    "M": 0.6458
+   },
+   "gen3_blocks10": {
+    "A": 0.3167,
+    "M": 0.5833
+   },
+   "gen4_blocks12": {
+    "A": 0.3611,
+    "M": 0.5556
+   },
+   "gen5_blocks14": {
+    "A": 0.3095,
+    "M": 0.4643
+   },
+   "gen6_blocks16": {
+    "A": 0.3542,
+    "M": 0.3958
+   }
+  }
+ }
+}

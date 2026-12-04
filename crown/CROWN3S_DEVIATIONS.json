@@ -1,0 +1,9 @@
+{
+ "schema": "cain42.crown3s.deviations.v1",
+ "study": "CROWN-3S (self-revised proposer; preregistered as CROWN-3 in 7b2d487ea)",
+ "D0_rename": "Renamed CROWN-3 -> CROWN-3S: a concurrent session preregistered a different study named CROWN-3 (artifacts/crown3/, prior-knowledge vs experience). No result of either study is shared.",
+ "D1_abort_budget": "Run started 2026-11-30 ~08:05Z and was stopped by the operator after 14 API calls ($0.256) when the shared host budget was found: combined Anthropic spend across 4 ledgers ~$4.1 of the $8 working cap, plus the peer study's $3.0 cap and this study's ~$3.2 need, projects to ~$9.8. A watchdog kill mid-run would have filled refused calls with random mutations, contaminating the M arms. No rows were written; no result exists; salts remain unopened for analysis. Resumes only with a new allocation from the owner.",
+ "spent_usd_this_study": 0.256124,
+ "status": "ABORTED_BEFORE_RESULT",
+ "external_review": "NOT_OBTAINED"
+}

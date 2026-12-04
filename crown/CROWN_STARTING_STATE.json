@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.crown.starting-state.v1",
+ "frozen_at": "2026-11-29T22:22:13.445541Z",
+ "repo_head": "f8e21cc4326bc55db41a0c07cf9fe2f03c4bc629",
+ "branch": "evolution-79",
+ "uncommitted_paths": 8143,
+ "note": "Shared working tree; uncommitted count is not attributable to one session.",
+ "newest_sealed_study_by_seal": "SYNTH-1",
+ "highest_seal": 949,
+ "studies_in_state_index": 486,
+ "class_counts": {
+  "PARTIAL": 37,
+  "NEGATIVE": 102,
+  "VERIFIED_BOUNDED": 249,
+  "REPORTED": 43,
+  "MEASURED": 11,
+  "UNCLASSIFIED": 40
+ },
+ "rsi_named_studies": 13,
+ "rsi_named_class_counts": {
+  "PARTIAL": 3,
+  "NEGATIVE": 4,
+  "VERIFIED_BOUNDED": 6
+ },
+ "external_review_counts": {
+  "NOT_OBTAINED": 346,
+  "NOT_REPORTED": 124,
+  "AWAITING_EXTERNAL_REVIEWER": 1,
+  "NOT COMPLETED": 1,
+  "NOT_COMPLETED": 5,
+  "{\"status\": \"NOT_OBTAINED\", \"gate\": \"BLOCKED\", \"note\": \"no external reviewer engaged; invitation kit published\"}": 1,
+  "{\"status\": \"NOT_OBTAINED\", \"gate\": \"BLOCKED\", \"note\": \"no external reviewer engaged\"}": 1,
+  "{\"status\": \"NOT_OBTAINED\", \"gate\": \"BLOCKED\"}": 3,
+  "null": 4
+ },
+ "state_index_sha256": "557cd7edf7cdf268183e5815072e1c15627453f1dc3aef9ecd077f8bcb86c984",
+ "public_claim_conflicts": [
+  {
+   "surface": "rsi-evidence-index.html (clawx, HF, gateway), commit fc4b7280c",
+   "claim": "'Number 3 in the world in real RSI evidence' (self-scored 0-12 composite)",
+   "problem": [
+    "Self-scored composite ranking; no accepted ranking exists.",
+    "Census omits AIDE2 (arXiv 2609.26457), RSI-Env (2611.01736), RRSI (2609.24972), MetaRSI/RSI2 (2609.06396), found in a 4-query search.",
+    "Competitor cells lack source passages and retrieval dates."
+   ],
+   "recommended_action": "Relabel as self-assessed and incomplete; remove the '#3 in the world' headline. NOT applied (concurrent session's page; public change needs owner OK)."
+  }
+ ]
+}
